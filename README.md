@@ -18,24 +18,6 @@ Nothing is installed system-wide. Everything lands in `%LOCALAPPDATA%\Psiphon`.
 
 ---
 
-## Requirements
-
-- Windows 10 1803 or newer (`tar.exe`), Windows 11 fine
-- A standard user account — **no admin needed**
-- Ability to run `.bat` files
-
----
-
-## Verify it's the real thing
-
-Before trusting a random repo, check the payload:
-
-- `psiphon3.exe` should be **8–10 MB**
-- Right-click → **Properties → Digital Signatures** → must say **Psiphon Inc.**
-
-If the signature tab is missing, the file was tampered with or truncated.
-
----
 
 ## Troubleshooting
 
@@ -77,11 +59,5 @@ value under `HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings`.
 
 ---
 
-## Uninstall
-
-Delete `%LOCALAPPDATA%\Psiphon` and the desktop shortcut. Nothing else is left behind
-except two `HKCU` keys, which are inert.
-
----
 
 Thanks to Unblocked-Steam for the idea. The batch file and most of this repo were made with AI. Fuck ai but for unblocked vpn its ok.. 
