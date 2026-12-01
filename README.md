@@ -84,4 +84,4 @@ except two `HKCU` keys, which are inert.
 
 ---
 
-Psiphon is by Psiphon Inc. — https://psiphon.ca. This repo is just a delivery wrapper.
+Thanks to Unblocked-Steam for the idea. The batch file and most of this repo were made with AI. Fuck ai but for unblocked vpn its ok.. 
